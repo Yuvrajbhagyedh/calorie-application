@@ -29,7 +29,7 @@ const FeatureBanner = () => {
         style={{
           position: 'absolute',
           inset: 0,
-          backgroundImage: `url(https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1920&q=80)`,
+          backgroundImage: `url(https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1920&q=75)`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundRepeat: 'no-repeat',

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import Logo from './Logo';
 
 const Footer = () => (
@@ -31,15 +32,16 @@ const Footer = () => (
         </p>
       </div>
       <div style={{ minWidth: 140 }}>
-        <p style={{ margin: 0, fontWeight: 700, color: 'var(--text-primary)', fontSize: '0.95rem' }}>Contact</p>
-        <p style={{ margin: '8px 0 0 0', color: 'var(--text-muted)', fontSize: '0.9rem' }}>hello@calorieiq.app</p>
-        <p style={{ margin: '4px 0 0 0', color: 'var(--text-muted)', fontSize: '0.9rem' }}>+1 (555) 012-3344</p>
+        <p style={{ margin: 0, fontWeight: 700, color: 'var(--text-primary)', fontSize: '0.95rem' }}>Developer</p>
+        <a href="https://yuvrajbhagyedh.github.io/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--text-muted)', display: 'block', textDecoration: 'none', fontSize: '0.9rem', marginTop: 8 }}>Yuvraj K — Portfolio</a>
+        <a href="https://github.com/Yuvrajbhagyedh" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--text-muted)', display: 'block', textDecoration: 'none', fontSize: '0.9rem', marginTop: 4 }}>GitHub</a>
       </div>
       <div style={{ minWidth: 100 }}>
         <p style={{ margin: 0, fontWeight: 700, color: 'var(--text-primary)', fontSize: '0.95rem' }}>Links</p>
         <a href="#features" style={{ color: 'var(--text-muted)', display: 'block', textDecoration: 'none', fontSize: '0.9rem', marginTop: 8 }}>Features</a>
         <a href="#planner" style={{ color: 'var(--text-muted)', display: 'block', textDecoration: 'none', fontSize: '0.9rem', marginTop: 4 }}>Planner</a>
-        <a href="/auth" style={{ color: 'var(--text-muted)', display: 'block', textDecoration: 'none', fontSize: '0.9rem', marginTop: 4 }}>Sign in</a>
+        <Link to="/auth" style={{ color: 'var(--text-muted)', display: 'block', textDecoration: 'none', fontSize: '0.9rem', marginTop: 4 }}>Sign in</Link>
+        <Link to="/auth?mode=register" style={{ color: 'var(--text-muted)', display: 'block', textDecoration: 'none', fontSize: '0.9rem', marginTop: 4 }}>Create account</Link>
       </div>
     </div>
     <p
