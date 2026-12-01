@@ -170,7 +170,8 @@ const ShopPage = () => {
                     style={{
                       width: '100%',
                       height: 200,
-                      objectFit: 'cover',
+                      objectFit: product.image.endsWith('.png') ? 'contain' : 'cover',
+                      background: product.image.endsWith('.png') ? '#fff' : undefined,
                       borderRadius: 12,
                       marginBottom: 16,
                       border: '1px solid rgba(245, 222, 179, 0.1)',

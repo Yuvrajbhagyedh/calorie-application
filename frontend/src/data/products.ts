@@ -19,7 +19,7 @@ export const offlineProducts: Product[] = [
     description: 'Dairy-free protein with a smooth cocoa taste.',
     price: 1999,
     image:
-      'https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1622484212850-eb596d769edc?auto=format&fit=crop&w=800&q=75',
     category: 'Supplements',
     inStock: true,
   },
@@ -29,7 +29,7 @@ export const offlineProducts: Product[] = [
     description: 'Leak-proof shaker with mixing ball.',
     price: 299,
     image:
-      'https://images.unsplash.com/photo-1615485925873-2d7bd2c6f2a3?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1579722820308-d74e571900a9?auto=format&fit=crop&w=800&q=75',
     category: 'Accessories',
     inStock: true,
   },
@@ -39,7 +39,7 @@ export const offlineProducts: Product[] = [
     description: 'Comfortable grip for yoga, stretching and core workouts.',
     price: 899,
     image:
-      'https://images.unsplash.com/photo-1599447292180-45a5d2b55137?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?auto=format&fit=crop&w=800&q=75',
     category: 'Fitness',
     inStock: true,
   },
@@ -49,7 +49,7 @@ export const offlineProducts: Product[] = [
     description: '5-band set for strength training anywhere.',
     price: 499,
     image:
-      'https://images.unsplash.com/photo-1596357395217-80de13130e92?auto=format&fit=crop&w=1200&q=80',
+      '/bands.png',
     category: 'Fitness',
     inStock: true,
   },
@@ -59,7 +59,7 @@ export const offlineProducts: Product[] = [
     description: 'Stay hydrated with a lightweight carry loop.',
     price: 649,
     image:
-      'https://images.unsplash.com/photo-1526401485004-2aa7f3b1f14c?auto=format&fit=crop&w=1200&q=80',
+      '/waterbottle.png',
     category: 'Accessories',
     inStock: true,
   },
@@ -69,7 +69,7 @@ export const offlineProducts: Product[] = [
     description: 'Supports strength and performance. Unflavoured.',
     price: 799,
     image:
-      'https://images.unsplash.com/photo-1600180758890-6b94519a8ba0?auto=format&fit=crop&w=1200&q=80',
+      '/creatine.png',
     category: 'Supplements',
     inStock: true,
   },

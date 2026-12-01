@@ -21,7 +21,7 @@ const HeroSection = ({ actions }: HeroSectionProps) => (
         Master your calories and stay on track with ease.
       </h1>
       <p style={{ color: 'var(--text-muted)', fontSize: '1.2rem', lineHeight: 1.8, maxWidth: 640, margin: '0 auto 32px' }}>
-        Smart logging, guided planning, and admin insights—all wrapped in a calming interface so you can focus on habits
+        Smart logging, guided planning, and progress insights—all wrapped in a calming interface so you can focus on habits
         that matter.
       </p>
       {actions ?? (

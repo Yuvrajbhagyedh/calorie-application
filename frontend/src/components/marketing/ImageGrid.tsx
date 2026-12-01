@@ -1,16 +1,15 @@
 import SectionHeader from './SectionHeader';
 
-// Shutterstock-style placeholder images - using Unsplash URLs for demo
-// Each URL is a distinct healthy meal shot (salads, bowls, balanced plates).
-const imageUrls = [
-  'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80', // salad bowl
-  'https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1200&q=80', // mixed bowl
-  'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80', // avocado toast plate
-  'https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aGVhbHRoeSUyMG1lYWx8ZW58MHx8MHx8&auto=format&fit=crop&w=1200&q=80', // veggie bowl variant
-  'https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8aGVhbHRoeSUyMG1lYWx8ZW58MHx8MHx8&auto=format&fit=crop&w=1200&q=80', // grain + veg plate
-  'https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8c2FsbW9uJTIwYm93bHxlbnwwfHwwfHx8&auto=format&fit=crop&w=1200&q=80', // salmon bowl
-  'https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=1200&q=80', // poke-style bowl
-  'https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=1200&q=80', // breakfast bowl
+// Distinct healthy-meal photos (Unsplash). Keep every entry unique.
+const images = [
+  { src: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=75', alt: 'Fresh salad bowl with avocado and vegetables' },
+  { src: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=75', alt: 'High-protein bowl with tofu, egg and vegetables' },
+  { src: 'https://images.unsplash.com/photo-1517673400267-0251440c45dc?auto=format&fit=crop&w=800&q=75', alt: 'Oatmeal bowls topped with berries and kiwi' },
+  { src: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=75', alt: 'Balanced plate of grilled meat and vegetables' },
+  { src: 'https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?auto=format&fit=crop&w=800&q=75', alt: 'Chickpea and vegetable power bowl' },
+  { src: 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=75', alt: 'Breakfast bowl with egg, avocado and greens' },
+  { src: 'https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=800&q=75', alt: 'Layered salad jar for meal prep' },
+  { src: 'https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=800&q=75', alt: 'Colourful mixed salad with seeds' },
 ];
 
 const ImageGrid = () => (
@@ -23,9 +22,9 @@ const ImageGrid = () => (
   >
     <div style={{ maxWidth: 1200, margin: '0 auto' }}>
       <SectionHeader
-        label="Why Calorie IQ"
-        title="Visual inspiration for your journey."
-        description="Discover healthy meals and lifestyle choices that align with your goals."
+        label="Eat well"
+        title="Real food, real progress."
+        description="Balanced, colourful meals that fit your calorie goals — log any of them in seconds."
         align="center"
       />
       <div
@@ -36,9 +35,9 @@ const ImageGrid = () => (
           marginTop: 48,
         }}
       >
-        {imageUrls.map((url, idx) => (
+        {images.map((img) => (
           <div
-            key={idx}
+            key={img.src}
             style={{
               position: 'relative',
               aspectRatio: '4/3',
@@ -58,8 +57,8 @@ const ImageGrid = () => (
             }}
           >
             <img
-              src={url}
-              alt={`Healthy meal ${idx + 1}`}
+              src={img.src}
+              alt={img.alt}
               style={{
                 width: '100%',
                 height: '100%',
