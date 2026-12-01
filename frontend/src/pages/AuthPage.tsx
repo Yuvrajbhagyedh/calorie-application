@@ -1,11 +1,12 @@
 import { useEffect, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { useAuthStore } from '../store/authStore';
 
 type Mode = 'login' | 'register';
 
 const AuthPage = () => {
-  const [mode, setMode] = useState<Mode>('login');
+  const [searchParams] = useSearchParams();
+  const [mode, setMode] = useState<Mode>(searchParams.get('mode') === 'register' ? 'register' : 'login');
   const [form, setForm] = useState({
     name: '',
     email: '',
@@ -21,7 +22,7 @@ const AuthPage = () => {
 
   useEffect(() => {
     if (hydrated && user) {
-      navigate(user.role === 'admin' ? '/admin' : '/', { replace: true });
+      navigate(user.role === 'admin' ? '/admin' : '/home', { replace: true });
     }
   }, [user, hydrated, navigate]);
 
@@ -55,6 +56,9 @@ const AuthPage = () => {
   return (
     <div style={{ minHeight: '100vh', display: 'grid', placeItems: 'center', padding: 16, background: 'var(--bg-primary)', overflowX: 'hidden' }}>
       <div className="card" style={{ width: '100%', maxWidth: 420 }}>
+        <Link to="/" style={{ display: 'inline-block', marginBottom: 16, color: 'var(--text-muted)', textDecoration: 'none', fontSize: '0.9rem' }}>
+          ← Back to home
+        </Link>
         <h2 style={{ marginTop: 0, color: 'var(--text-primary)', fontSize: 'clamp(1.5rem, 4vw, 2rem)' }}>{mode === 'login' ? 'Welcome Back' : 'Create an account'}</h2>
         <p style={{ color: 'var(--text-muted)', fontSize: '1rem', marginBottom: 24 }}>
           {mode === 'login' ? 'Log in to continue tracking your meals.' : 'Start logging calories in seconds.'}

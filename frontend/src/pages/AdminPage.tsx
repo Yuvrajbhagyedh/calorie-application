@@ -26,7 +26,7 @@ const AdminPage = () => {
 
   useEffect(() => {
     if (user && user.role !== 'admin') {
-      navigate('/', { replace: true });
+      navigate('/home', { replace: true });
     }
   }, [user, navigate]);
 
