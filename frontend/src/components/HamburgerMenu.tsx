@@ -16,13 +16,13 @@ const HamburgerMenu = ({ variant = 'app' }: HamburgerMenuProps) => {
   const marketingLinks = [
     { label: 'Home', target: 'hero' },
     { label: 'Features', target: 'features' },
-    { label: 'Insights', target: 'insights' },
+    { label: 'Gallery', target: 'gallery' },
     { label: 'Planner', target: 'planner' },
     { label: 'Contact', target: 'footer' },
   ];
 
   const appLinks = [
-    { label: 'Home', to: '/' },
+    { label: 'Home', to: '/home' },
     { label: 'Shop', to: '/shop' },
     { label: 'Growth', to: '/growth' },
     { label: 'Profile', to: '/profile' },
@@ -171,7 +171,7 @@ const HamburgerMenu = ({ variant = 'app' }: HamburgerMenuProps) => {
                     className="btn btn-primary"
                     onClick={() => {
                       logout();
-                      navigate('/auth');
+                      navigate('/');
                       setIsOpen(false);
                     }}
                     style={{ width: '100%' }}
@@ -186,8 +186,8 @@ const HamburgerMenu = ({ variant = 'app' }: HamburgerMenuProps) => {
                   <button className="btn" onClick={() => { navigate('/auth'); setIsOpen(false); }} style={{ width: '100%' }}>
                     Log in
                   </button>
-                  <button className="btn btn-primary" onClick={() => { handleScroll('planner'); setIsOpen(false); }} style={{ width: '100%' }}>
-                    Try planner
+                  <button className="btn btn-primary" onClick={() => { navigate('/auth?mode=register'); setIsOpen(false); }} style={{ width: '100%' }}>
+                    Sign up
                   </button>
                 </div>
               )}

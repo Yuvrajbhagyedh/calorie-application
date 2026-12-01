@@ -15,7 +15,7 @@ const imageUrls = [
 
 const ImageGrid = () => (
   <section
-    id="features"
+    id="gallery"
     style={{
       background: 'radial-gradient(circle at top, rgba(0, 216, 255, 0.08), transparent 55%)',
       padding: '80px 24px',

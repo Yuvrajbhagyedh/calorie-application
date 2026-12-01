@@ -9,13 +9,13 @@ import { useAuthStore } from '../../store/authStore';
 const marketingLinks = [
   { label: 'Home', target: 'hero' },
   { label: 'Features', target: 'features' },
-  { label: 'Insights', target: 'insights' },
+  { label: 'Gallery', target: 'gallery' },
   { label: 'Planner', target: 'planner' },
   { label: 'Contact', target: 'footer' },
 ];
 
 const appLinks = [
-  { label: 'Home', to: '/' },
+  { label: 'Home', to: '/home' },
   { label: 'Shop', to: '/shop' },
   { label: 'Growth', to: '/growth' },
   { label: 'Profile', to: '/profile' },
@@ -121,7 +121,7 @@ const LandingNavbar = ({ variant = 'marketing' }: LandingNavbarProps) => {
                   className="btn btn-primary"
                   onClick={() => {
                     logout();
-                    navigate('/auth');
+                    navigate('/');
                   }}
                 >
                   Logout
@@ -132,8 +132,8 @@ const LandingNavbar = ({ variant = 'marketing' }: LandingNavbarProps) => {
                 <button className="btn" onClick={() => navigate('/auth')}>
                   Log in
                 </button>
-                <button className="btn btn-primary" onClick={() => handleScroll('planner')}>
-                  Try planner
+                <button className="btn btn-primary" onClick={() => navigate('/auth?mode=register')}>
+                  Sign up
                 </button>
               </>
             )}

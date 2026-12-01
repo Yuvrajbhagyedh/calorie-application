@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 
 const FeatureBanner = () => {
   const [mounted, setMounted] = useState(false);
@@ -137,8 +138,8 @@ const FeatureBanner = () => {
         >
           Stay consistent with gentle tracking. No guilt, no overwhelm—just clarity.
         </p>
-        <a
-          href="#tracker"
+        <Link
+          to="/auth?mode=register"
           className="btn btn-primary feature-banner-cta"
           style={{
             padding: '16px 36px',
@@ -146,10 +147,11 @@ const FeatureBanner = () => {
             fontWeight: 700,
             boxShadow: '0 12px 40px rgba(34, 197, 94, 0.35)',
             border: 'none',
+            textDecoration: 'none',
           }}
         >
-          Log your next meal →
-        </a>
+          Start logging for free →
+        </Link>
       </div>
 
       {/* Bottom fade */}

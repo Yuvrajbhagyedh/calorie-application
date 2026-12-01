@@ -1,4 +1,10 @@
-const HeroSection = () => (
+import type { ReactNode } from 'react';
+
+interface HeroSectionProps {
+  actions?: ReactNode;
+}
+
+const HeroSection = ({ actions }: HeroSectionProps) => (
   <section
     id="hero"
     style={{
@@ -18,9 +24,11 @@ const HeroSection = () => (
         Smart logging, guided planning, and admin insights—all wrapped in a calming interface so you can focus on habits
         that matter.
       </p>
-      <a className="btn btn-primary" href="#tracker" style={{ padding: '14px 32px', fontSize: '1rem', textDecoration: 'none' }}>
-        Start tracking today
-      </a>
+      {actions ?? (
+        <a className="btn btn-primary" href="#tracker" style={{ padding: '14px 32px', fontSize: '1rem', textDecoration: 'none' }}>
+          Start tracking today
+        </a>
+      )}
     </div>
   </section>
 );
